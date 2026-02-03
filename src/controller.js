@@ -80,7 +80,7 @@ export const deleteNoteById = (req, res) => {
       message: 'Catatn berhasil dihapus'
     });
   }
-  
+
   return res.status(404).json({
     status: 'fail',
     message: 'catatn gagal diHapus, Id tidak ditemukan'
